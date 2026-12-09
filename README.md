@@ -274,7 +274,7 @@ Esta versión fue preparada como parte de mi portafolio personal de desarrollo d
 ### Información académica
 
 - Institución: Instituto Tecnológico de las Américas (ITLA).
-- Asignatura: Fundamentos de Programación.
+- Asignatura: Programación.
 - Profesor: Carlos B. Ogando M.
 - Año: 2026.
 
