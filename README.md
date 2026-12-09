@@ -13,7 +13,7 @@ MiniSocial es una aplicación de red social desarrollada en Python que funciona 
 
 Permite registrar usuarios, iniciar sesión, administrar perfiles, crear publicaciones, realizar interacciones sociales y buscar contenido dentro de la plataforma.
 
-El proyecto fue desarrollado en equipo como parte de la asignatura Fundamentos de Programación del Instituto Tecnológico de las Américas (ITLA).
+El proyecto fue desarrollado en equipo como parte de la asignatura Programación del Instituto Tecnológico de las Américas (ITLA).
 
 Su objetivo es aplicar conceptos de programación, estructuras de datos, algoritmos, autenticación y almacenamiento persistente mediante una aplicación funcional.
 
